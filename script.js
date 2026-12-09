@@ -1,3 +1,4 @@
+//
 $(function () {
   var mobileQuery = window.matchMedia('(max-width: 768px)')
   var $sideNavWrap = $('.side-nav-wrap')
@@ -10,7 +11,7 @@ $(function () {
   // כדי להוסיף עוד תמונות בעתיד — פשוט שכפל בלוק נוסף בתוך המערך הזה.
   var photos = [
     {
-      url: 'https://images.unsplash.com/photo-1554733998-0ddd4f28f5d0?auto=format&fit=crop&w=1400&q=85',
+      url: 'https://images.unsplash.com/photo-1614204424926-196a80bf0be8?auto=format&fit=crop&w=1400&q=85',
       category: 'portraits',
       categoryLabel: 'פורטרטים ואנשים',
       caption:
