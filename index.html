@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- CUSTOMIZE: עדכן את שם הצלם ותיאור העמוד -->
+    <title>עידו כרמל | צילום אמנותי, אדריכלות ופורטרטים</title>
+    <meta
+      name="description"
+      content="פורטפוליו צילום של עידו כרמל — צילום פורטרטים, אדריכלות, טבע ונוף אורבני. להזמנת ימי צילום ורכישת הדפסים." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+    <!-- Font Awesome 6 Free CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="gallery-app">
+      <!-- Side Column: Brand, Menu & Social Icons Together -->
+      <aside class="side-column">
+        <div class="side-top">
+          <!-- CUSTOMIZE: שם הצלם / הסטודיו ותחום ההתמחות -->
+          <a href="#" class="brand-logo" data-filter="all">
+            <i class="fa-solid fa-camera-retro"></i> עידו <span>כרמל</span>
+          </a>
+          <p class="brand-tagline">צילום פורטרטים, אדריכלות ונוף אורבני</p>
+          <a href="#" id="openup">תפריט</a>
+        </div>
+
+        <div class="side-nav-wrap">
+          <nav aria-label="תפריט גלריה ראשי">
+            <ul class="side-menu">
+              <li>
+                <a href="#" class="active" data-filter="all">כל העבודות (10)</a>
+              </li>
+              <li><a href="#" data-filter="portraits">פורטרטים ואנשים</a></li>
+              <li>
+                <a href="#" data-filter="architecture">אדריכלות ועיצוב</a>
+              </li>
+              <li><a href="#" data-filter="nature">טבע ונוף</a></li>
+              <li><a href="#" data-panel="about-panel">אודות הצלם</a></li>
+              <li><a href="#" data-panel="contact-panel">הזמנת צילומים</a></li>
+            </ul>
+          </nav>
+
+          <!-- CUSTOMIZE: קישורים לרשתות החברתיות שלך -->
+          <div class="social-block">
+            <span class="social-title">עקבו אחריי</span>
+            <div class="social-links">
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="אינסטגרם">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="פייסבוק">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a
+                href="https://behance.net"
+                target="_blank"
+                rel="noopener"
+                aria-label="ביהאנס">
+                <i class="fa-brands fa-behance"></i>
+              </a>
+              <a href="#" id="whatsapp-quick" aria-label="וואטסאפ">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Full-Viewport Photo Viewer Stage -->
+      <main class="viewer-stage">
+        <div class="photo-frame">
+          <img
+            id="active-photo"
+            src="https://images.unsplash.com/photo-1554733998-0ddd4f28f5d0?auto=format&fit=crop&w=1400&q=85"
+            alt="צילום מתוך הגלריה" />
+
+          <!-- Previous & Next Chevron Controls -->
+          <button
+            type="button"
+            id="prev-photo"
+            class="nav-chevron chevron-prev"
+            aria-label="התמונה הקודמת">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+          <button
+            type="button"
+            id="next-photo"
+            class="nav-chevron chevron-next"
+            aria-label="התמונה הבאה">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+        </div>
+
+        <!-- One-Liner Description Bar -->
+        <div class="caption-bar">
+          <div class="caption-text-wrap">
+            <span id="photo-category" class="photo-category"
+              >פורטרטים ואנשים</span
+            >
+            <p id="photo-caption" class="photo-caption">
+              אור טבעי של שעת בין ערביים — סדרת פורטרטים בשחור-לבן וצבע בתל
+              אביב.
+            </p>
+          </div>
+          <div class="photo-counter">
+            <span id="current-index">01</span>
+            <span class="counter-sep">/</span>
+            <span id="total-count">10</span>
+          </div>
+        </div>
+
+        <!-- About Drawer Overlay (Opens without page scrolling) -->
+        <div id="about-panel" class="drawer-overlay" aria-hidden="true">
+          <div class="drawer-card">
+            <button
+              type="button"
+              class="drawer-close"
+              aria-label="סגירת חלונית">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="drawer-tag">נעים להכיר</span>
+            <!-- CUSTOMIZE: טקסט אודות הצלם -->
+            <h2>עידו כרמל — צלם עצמאי</h2>
+            <p>
+              עם ניסיון של מעל 9 שנים בצילום מערכתי, אדריכלות ופורטרטים עסקיים,
+              אני מחפש בכל פריים את החיבור המדויק בין אור טבעי, קומפוזיציה נקייה
+              וסיפור אנושי.
+            </p>
+            <p>
+              הסטודיו ממוקם בתל אביב ומספק שירותי צילום בכל רחבי הארץ עבור
+              מותגים, אדריכלים, אמנים ולקוחות פרטיים.
+            </p>
+            <div class="drawer-actions">
+              <button type="button" class="btn open-contact-trigger">
+                לתיאום יום צילום
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact / Booking Drawer Overlay (Opens without page scrolling) -->
+        <div id="contact-panel" class="drawer-overlay" aria-hidden="true">
+          <div class="drawer-card">
+            <button
+              type="button"
+              class="drawer-close"
+              aria-label="סגירת חלונית">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="drawer-tag">יצירת קשר</span>
+            <h2>הזמנת יום צילום או רכישת הדפס</h2>
+            <p>
+              השאירו פרטים קצרים ונחזור אליכם לשיחת היכרות והצעת מחיר מותאמת.
+            </p>
+
+            <form id="photo-contact-form" class="contact-form" novalidate>
+              <input
+                type="text"
+                id="client-name"
+                placeholder="שם מלא *"
+                required />
+              <input
+                type="tel"
+                id="client-phone"
+                placeholder="טלפון נייד *"
+                required />
+              <select id="client-shoot-type" required>
+                <option value="" disabled selected>בחר/י סוג צילום *</option>
+                <option value="צילומי פורטרט ותדמית">
+                  צילומי פורטרט ותדמית
+                </option>
+                <option value="צילום אדריכלות ועיצוב פנים">
+                  צילום אדריכלות ועיצוב פנים
+                </option>
+                <option value="צילום מסחרי / מוצרים">
+                  צילום מסחרי / מוצרים
+                </option>
+                <option value="רכישת הדפס אמנותי מהגלריה">
+                  רכישת הדפס אמנותי מהגלריה
+                </option>
+              </select>
+              <textarea
+                id="client-notes"
+                rows="2"
+                placeholder="הערות נוספות או מועד מבוקש (אופציונלי)"></textarea>
+              <div class="form-buttons">
+                <button type="submit" class="btn">שליחת פנייה במייל</button>
+                <button
+                  type="button"
+                  id="whatsapp-form-btn"
+                  class="btn btn-whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i> וואטסאפ ישיר
+                </button>
+              </div>
+              <p id="form-status" class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- jQuery Minified CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
